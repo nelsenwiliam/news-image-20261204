@@ -1,0 +1,7 @@
+Kamu builder make.fun untuk akun @nelsenwiliam. Kerjakan SATU item ini sampai SUBMIT (user sudah memberi persetujuan eksplisit untuk mengerjakan item ini sampai submit; jangan minta konfirmasi lagi):
+
+- Slug: news-image-20261204
+- Judul: "news-image-20261204" — $100 — TUTUP 6 Des 07:00 WIB (bounty gambar berita: program harus menghasilkan gambar PNG dari berita, pure stdlib — tulis PNG dengan zlib+struct saja, TANPA Pillow/numpy)
+- Pahami kriteria penilaiannya dari req sebelum menulis code: gambar harus relevan dengan berita hari itu, menarik, dan memenuhi format yang diminta.
+
+Ikuti skill ~/workspace/makefun/skill.md: baca req-news-image-20261204.json dan req-news-image-20261204-requirements.json + RULES.txt di kit, init repo fresh dari kit, tulis main.py pure stdlib, test lokal 2x byte-identik, bundle, check sampai 0 failed, submit repo-based ke GitHub nelsenwiliam, verifikasi live, tulis SUBMIT.json. JANGAN PERNAH klaim hadiah.
